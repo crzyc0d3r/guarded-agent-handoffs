@@ -17,18 +17,7 @@ The first command forwards two identical greetings and the current request while
 
 ## Decision boundaries
 
-```mermaid
-flowchart TD
-    A[Input check] --> B[Select enabled route and validate metadata]
-    B --> C[Build recipient history]
-    C --> D[Check destination input]
-    D -->|Forward within hop limit| D
-    D -->|Handle locally| E[Check tool arguments]
-    E --> F[Call tool and record completion]
-    F --> G[Check tool result]
-    G --> H[Check final reply]
-    H --> I[Deliver]
-```
+![Agents validate each handoff and the recipient’s history before checking tool calls, results and the final reply.](docs/architecture.svg)
 
 Trusted routing rules determine the destination from the current request. A caller may pass exactly two metadata fields. The reason must agree with triage and priority must be `normal` or `urgent`. A disabled or missing transfer stops execution. A trusted forwarding map can direct a specialist to another destination, subject to a fixed hop limit.
 
