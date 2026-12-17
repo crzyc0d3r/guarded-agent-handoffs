@@ -1,43 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="740" viewBox="0 0 960 740" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="910" viewBox="0 0 960 910" role="img" aria-labelledby="title description">
   <title id="title">Agents validate each handoff and the recipient’s history before checking tool calls, results and the final reply.</title>
   <desc id="description">Check the request, select a permitted route and validate the handoff and recipient history. The destination checks the input again and may forward it within the hop limit. Local handling validates the tool arguments, records execution and checks the result and reply before delivery.</desc>
-  <defs>
-    <style>
-      svg { --bg:#f8fafc; --frame:#cbd8e6; --fg:#152d48; --sub:#3b536b; --line:#59708b; --card:#fff; --end:#152d48; --on:#fff }
-      .green {color:#00786d} .blue {color:#2a5bc0} .amber {color:#b64d18} .violet {color:#6b51b8}
-      .neutral {color:var(--line)} .ink {color:var(--end)}
-      .page {fill:var(--bg)} .outline {stroke:var(--frame);stroke-width:2}
-      .line,.glyph {fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:3}
-      .return {stroke-dasharray:7 7}
-      .box {fill:var(--card);stroke:currentColor;stroke-opacity:.48;stroke-width:1.8}
-      .well {fill:currentColor;fill-opacity:.1}
-      text {font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-weight:650;fill:var(--fg)}
-      .main,.title,.mini {letter-spacing:-.3px} .body {font-weight:400;fill:var(--sub)}
-      .tag,.mini {fill:currentColor} .ink .box {fill:var(--end);stroke:none}
-      .ink text {fill:var(--on)} .ink .well {fill:var(--on);fill-opacity:.13} .ink use {color:var(--on)}
-      @media (prefers-color-scheme:dark) {
-        svg {--bg:#101b2a; --frame:#334960; --fg:#f1f5fc; --sub:#c0cfe2; --line:#abbfd7; --card:#1a2b41; --end:#dceaff; --on:#10213a}
-        .green {color:#5ddccb} .blue {color:#94bbff} .amber {color:#ffaf7c} .violet {color:#c2affe}
-      }
-    </style>
-    <g id="shield" class="glyph"><path d="M24 3 6 10v10q0 15 18 25 18-10 18-25V10zM15 23l6 6 12-13"/></g>
-    <g id="split" class="glyph"><path d="M5 24h9q9 0 11-8t11-7h7l-6-6m6 6-6 6M14 24q9 0 11 8t11 7h7l-6-6m6 6-6 6"/></g>
-    <g id="eye" class="glyph"><path d="M2 24Q24-8 46 24 24 56 2 24Z"/><circle cx="24" cy="24" r="8"/></g>
-    <g id="play" class="glyph"><circle cx="24" cy="24" r="20"/><path d="M19 14v20l15-10z"/></g>
-    <g id="list" class="glyph"><path d="m4 10 4 4 7-8m5 4h24M4 24l4 4 7-8m5 4h24M4 38l4 4 7-8m5 4h24"/></g>
-    <g id="send" class="glyph"><path d="M3 20 44 5 30 44l-9-16ZM21 28 44 5M21 28l-4 12 9-5"/></g>
-  </defs>
-  <rect class="page outline" x="1" y="1" width="958" height="738" rx="24"/>
-  <g class="neutral"><path d="M480 95V129" class="line"/><path d="M474 125h12l-6 10Z" fill="currentColor"/></g>
-  <g class="neutral"><path d="M480 227V261" class="line"/><path d="M474 257h12l-6 10Z" fill="currentColor"/></g>
-  <g class="neutral"><path d="M480 359V393" class="line"/><path d="M474 389h12l-6 10Z" fill="currentColor"/></g>
-  <g class="neutral"><path d="M480 491V525" class="line"/><path d="M474 521h12l-6 10Z" fill="currentColor"/></g>
-  <g class="neutral"><path d="M480 603V637" class="line"/><path d="M474 633h12l-6 10Z" fill="currentColor"/></g>
-  <g class="blue"><path d="M126 314H48q-15 0 -15 -15V197q0 -15 15 -15H85" class="line return"/><path d="M81 176v12l11 -6Z" fill="currentColor"/><g transform="translate(33 248) rotate(-90)"><rect class="page" x="-42.6" y="-14" width="85.2" height="28" rx="10"/><text x="0" y="6" class="tag" font-size="17" >Forward</text></g></g>
-  <g class="ink"><rect class="box" x="162" y="26" width="636" height="68" rx="34"/><circle class="well" cx="208" cy="60" r="27"/><use xlink:href="#shield" transform="translate(191 43) scale(0.71)"/><text x="511" y="68" class="main" font-size="25" >Check the incoming request</text></g>
-  <g class="green"><rect class="box" x="95" y="138" width="770" height="88" rx="16"/><circle class="well" cx="141" cy="182" r="27"/><use xlink:href="#split" transform="translate(124 165) scale(0.71)"/><text x="511" y="178" class="title" font-size="23" >Select an enabled route</text><text x="511" y="204" class="body" font-size="19" >Validate handoff metadata and construct the recipient’s history.</text></g>
-  <g class="violet"><rect class="box" x="128" y="270" width="704" height="88" rx="16"/><circle class="well" cx="174" cy="314" r="27"/><use xlink:href="#eye" transform="translate(157 297) scale(0.71)"/><text x="511" y="310" class="title" font-size="23" >Check the destination input</text><text x="511" y="336" class="body" font-size="19" >Forward again only within the remaining hop limit.</text></g>
-  <g class="blue"><rect class="box" x="95" y="402" width="770" height="88" rx="16"/><circle class="well" cx="141" cy="446" r="27"/><use xlink:href="#play" transform="translate(124 429) scale(0.71)"/><text x="511" y="442" class="title" font-size="23" >Handle the request locally</text><text x="511" y="468" class="body" font-size="19" >Validate tool arguments, run the tool and record completion.</text></g>
-  <g class="green"><rect class="box" x="128" y="534" width="704" height="68" rx="16"/><circle class="well" cx="174" cy="568" r="27"/><use xlink:href="#list" transform="translate(157 551) scale(0.71)"/><text x="511" y="576" class="title" font-size="23" >Check the tool result and final response</text></g>
-  <g class="ink"><rect class="box" x="162" y="646" width="636" height="68" rx="34"/><circle class="well" cx="208" cy="680" r="27"/><use xlink:href="#send" transform="translate(191 663) scale(0.71)"/><text x="511" y="688" class="main" font-size="25" >Deliver the checked reply</text></g>
+  <style>
+    text { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; text-anchor: middle; fill: #f1f5fc; font-weight: 700; letter-spacing: -.3px; }
+    .hero { fill: currentColor; font-weight: 700; letter-spacing: -.6px; }
+    .detail { fill: #c0cfe2; font-weight: 400; letter-spacing: 0; }
+    .inverse { fill: #10213a; }
+    .label { fill: currentColor; font-weight: 600; letter-spacing: 0; }
+    .line,.glyph { fill: none; stroke: currentColor; stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+    .return { stroke-dasharray: 8 8; }
+    .inverse.detail { fill: #253c59; }
+    .page { fill: #101b2a; } .tag {fill: currentColor;}
+  </style>
+  <rect x="1" y="1" width="958" height="908" rx="24" fill="#101b2a" stroke="#304157" stroke-width="2"/>
+  <g color="#c1d4ea"><path d="M480 95V129" class="line"/><path d="M474 125h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#c1d4ea"><path d="M480 312V346" class="line"/><path d="M474 342h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#c1d4ea"><path d="M480 444V478" class="line"/><path d="M474 474h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#c1d4ea"><path d="M480 661V695" class="line"/><path d="M474 691h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#c1d4ea"><path d="M480 773V807" class="line"/><path d="M474 803h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#ffad79"><path d="M126 399H48q-15 0 -15 -15V239.5q0 -15 15 -15H85" class="line return"/><path d="M81 218.5v12l11 -6Z" fill="currentColor"/><g transform="translate(33 333) rotate(-90)"><rect class="page" x="-42.6" y="-14" width="85.2" height="28" rx="10"/><text x="0" y="6" class="tag" font-size="17">Forward</text></g></g>
+  <g color="#dae8fa"><rect x="162" y="26" width="636" height="68" rx="34" fill="#dae8fa" stroke="#dae8fa" stroke-width="1.7"/><g transform="translate(189 41) scale(0.950)" stroke="#12b69e" fill="none" stroke-linecap="round" stroke-width="3.7"><path d="M3 16v8m7-15v22m7-27v32m7-23v14m7-20v26m7-18v10"/></g><text x="518" y="68" class="inverse" font-size="25.7">Check the incoming request</text></g>
+  <g color="#57e0cb"><g transform="translate(345 219) scale(1.1250)" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 40H80C118 40 120 12 152 12H188M81 40C118 40 120 68 152 68H188" stroke-width="4"/><path d="M80 40H188" stroke-dasharray="4 5"/><circle cx="81" cy="40" r="10" fill="#101b2a"/><circle cx="81" cy="40" r="5" fill="currentColor" stroke="none"/><rect x="188" y="5" width="38" height="14" rx="6" fill="currentColor" fill-opacity=".1"/><rect x="188" y="33" width="38" height="14" rx="6" fill="currentColor" fill-opacity=".1"/><rect x="188" y="61" width="38" height="14" rx="6" fill="currentColor" fill-opacity=".1"/></g></g><text x="480" y="174" class="hero" font-size="26">Select an enabled route</text><text x="480" y="200" class="detail" font-size="19.4">Validate handoff metadata and construct the recipient’s history.</text></g>
+  <g color="#c1d4ea"><rect x="128" y="355" width="704" height="88" rx="15" fill="#203249" stroke="#849db9" stroke-width="1.7"/><g transform="translate(146 383.67) scale(0.3833)" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 40H228" stroke-opacity=".45"/><circle cx="34" cy="40" r="18" fill="#101b2a"/><path d="M26 40l6 6 11-13" stroke-width="3"/><circle cx="120" cy="40" r="18" fill="#101b2a"/><path d="M112 40l6 6 11-13" stroke-width="3"/><circle cx="206" cy="40" r="18" fill="#101b2a"/><path d="M198 40l6 6 11-13" stroke-width="3"/></g></g><text x="521" y="395" class="main" font-size="23.7">Check the destination input</text><text x="521" y="421" class="detail" font-size="19.4">Forward again only within the remaining hop limit.</text></g>
+  <g color="#8eb5ff"><g transform="translate(345 568) scale(1.1250)" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="4" width="66" height="14" rx="3" fill="currentColor" fill-opacity=".23"/><path d="M16 9h17" stroke-width="1.7" opacity="0.75"/><path d="M16 13h37" stroke-width="1.7" opacity="0.55"/><path d="M54 9h13" stroke-width="1.7" opacity="0.65"/><path d="M92 11h134" stroke-width="7" opacity="0.14"/><path d="M92 11h118" stroke-width="7" opacity="1"/><rect x="9" y="23" width="66" height="14" rx="3" fill="currentColor" fill-opacity=".08" stroke-opacity=".35"/><path d="M16 28h29" stroke-width="1.7" opacity="0.75"/><path d="M16 32h33" stroke-width="1.7" opacity="0.55"/><path d="M54 28h13" stroke-width="1.7" opacity="0.65"/><path d="M92 30h134" stroke-width="7" opacity="0.14"/><path d="M92 30h67" stroke-width="7" opacity="0.52"/><rect x="9" y="42" width="66" height="14" rx="3" fill="currentColor" fill-opacity=".23"/><path d="M16 47h17" stroke-width="1.7" opacity="0.75"/><path d="M16 51h29" stroke-width="1.7" opacity="0.55"/><path d="M54 47h13" stroke-width="1.7" opacity="0.65"/><path d="M92 49h134" stroke-width="7" opacity="0.14"/><path d="M92 49h128" stroke-width="7" opacity="1"/><rect x="9" y="61" width="66" height="14" rx="3" fill="currentColor" fill-opacity=".08" stroke-opacity=".35"/><path d="M16 66h29" stroke-width="1.7" opacity="0.75"/><path d="M16 70h25" stroke-width="1.7" opacity="0.55"/><path d="M54 66h13" stroke-width="1.7" opacity="0.65"/><path d="M92 68h134" stroke-width="7" opacity="0.14"/><path d="M92 68h90" stroke-width="7" opacity="0.52"/></g></g><text x="480" y="523" class="hero" font-size="26">Handle the request locally</text><text x="480" y="549" class="detail" font-size="19.4">Validate tool arguments, run the tool and record completion.</text></g>
+  <g color="#57e0cb"><rect x="128" y="704" width="704" height="68" rx="15" fill="#103633" stroke="#347d74" stroke-width="1.7"/><text x="480" y="746" class="main" font-size="23.7">Check the tool result and final response</text></g>
+  <g color="#dae8fa"><rect x="162" y="816" width="636" height="68" rx="34" fill="#dae8fa" stroke="#dae8fa" stroke-width="1.7"/><g transform="translate(189 831) scale(0.950)" stroke="#3e71bf" fill="none" stroke-linecap="round" stroke-width="3.7"><path d="M3 16v8m7-15v22m7-27v32m7-23v14m7-20v26m7-18v10"/></g><text x="518" y="858" class="inverse" font-size="25.7">Deliver the checked reply</text></g>
 </svg>
